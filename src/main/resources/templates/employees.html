@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Employees</title>
+</head>
+<body>
+
+<table border="1">
+  <thead>
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Branch</th>
+    <th>Salary</th>
+  </tr>
+  </thead>
+
+  <tbody>
+  <tr th:each="employee : ${employees}">
+    <td th:text="${employee.id}">-1</td>
+    <td th:text="${employee.name}">Default Name</td>
+    <td th:text="${employee.branch}">Default Branch</td>
+    <td th:text="${employee.salary}">-999.34</td>
+  </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
